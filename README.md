@@ -1,8 +1,8 @@
-# Microservices Tutorial with Spring Boot
+# Microservices Tutorial For Beginners with Spring Boot
 
 ## 🚀 Introduction
 
-Welcome to this comprehensive tutorial on building microservices using Spring Boot! This project demonstrates a complete microservices architecture with practical examples that you can run and experiment with.
+Welcome to this comprehensive tutorial on building microservices using Spring Boot! This project demonstrates a complete microservices architecture with practical examples that you can run and experiment with. This is for very entry level learners.
 
 ## 📚 What You'll Learn
 
@@ -1545,17 +1545,6 @@ Feel free to contribute to this tutorial by:
 - Adding new features
 - Improving documentation
 
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-## 🙏 Acknowledgments
-
-- Spring Boot team for the excellent framework
-- Netflix for Eureka service discovery
-- The open-source community for various libraries and tools
-
----
 
 **Happy Learning! 🎉**
 
